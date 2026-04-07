@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@config "../../tailwind.config.ts";
+
+:root {
+  --bg:       #0b0d14;
+  --bg2:      #111420;
+  --bg3:      #171b2e;
+  --surface:  #1c2138;
+  --surface2: #222844;
+  --border:   #2a3154;
+  --border2:  #3a4470;
+  --accent:   #4f6ef7;
+  --accent2:  #7c9dff;
+  --green:    #22d97a;
+  --green-d:  #0f3d23;
+  --green-b:  #1a5e35;
+  --amber:    #f5a623;
+  --amber-d:  #3d2800;
+  --red:      #f04848;
+  --red-d:    #3d0a0a;
+  --teal:     #00d4b4;
+  --teal-d:   #003d36;
+  --muted:    #6b7aaa;
+  --text:     #c8d0f0;
+  --text2:    #8899cc;
+  --text3:    #4a5580;
+  --white:    #f0f4ff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-inter), sans-serif;
+  min-height: 100vh;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-syne), sans-serif;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+@keyframes nodePulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+/* Base Tag styles exactly as requested */
+.tag-blue {
+  background-color: rgba(79,110,247,0.15);
+  color: #7c9dff;
+  border-color: rgba(79,110,247,0.3);
+}
+.tag-green {
+  background-color: #0f3d23;
+  color: #22d97a;
+  border-color: #1a5e35;
+}
+.tag-amber {
+  background-color: #3d2800;
+  color: #f5a623;
+  border-color: #5a3d00;
+}
+.tag-red {
+  background-color: #3d0a0a;
+  color: #f04848;
+  border-color: #6b1515;
+}
+.tag-teal {
+  background-color: #003d36;
+  color: #00d4b4;
+  border-color: #005a4f;
+}
